@@ -1,0 +1,117 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 400" width="1000" height="400">
+<defs>
+<linearGradient id="bg2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff1a8"/><stop offset="1" stop-color="#ffc6e0"/></linearGradient>
+<clipPath id="r2"><rect width="1000" height="400" rx="24"/></clipPath>
+<pattern id="st" width="40" height="40" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="20" height="40" fill="#fff" opacity=".25"/></pattern>
+</defs>
+<style>
+.lk{fill:#151515}
+.cf{animation:fall 7s linear infinite}
+@keyframes fall{0%{transform:translate(0,0) rotate(0)}100%{transform:translate(var(--sw),440px) rotate(720deg)}}
+.eyes{transform-box:fill-box;transform-origin:50% 50%;animation:bl 4s infinite}
+@keyframes bl{0%,90%,100%{transform:scaleY(1)}94%{transform:scaleY(.08)}}
+.bounce{transform-box:fill-box;transform-origin:50% 100%;animation:bn 1.6s cubic-bezier(.3,1.6,.6,1) infinite}
+@keyframes bn{0%,100%{transform:translateY(0) scale(1,1)}15%{transform:translateY(0) scale(1.15,.85)}35%{transform:translateY(-22px) scale(.92,1.1)}55%{transform:translateY(0) scale(1.08,.92)}70%{transform:translateY(0) scale(1,1)}}
+
+.ttl{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-weight:900;font-size:28px;fill:#2b1d4a}
+.ttl2{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-weight:700;font-size:16px;fill:#6b4fa0}
+.nm{font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-weight:900;font-size:22px;fill:#fff;stroke:#2b1d4a;stroke-width:4px;paint-order:stroke}
+.mv{animation:belt 6s linear infinite}@keyframes belt{from{transform:translate(20px,288px)}to{transform:translate(700px,288px)}}
+.roll{animation:spin 1s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
+.led{animation:bk .6s steps(2) infinite}@keyframes bk{50%{opacity:.2}}
+.swipe{transform-box:fill-box;transform-origin:0% 0%;animation:sw 1.5s ease-in-out infinite}
+@keyframes sw{0%,60%,100%{transform:rotate(-35deg)}75%{transform:rotate(8deg)}}
+.tilt{transform-box:fill-box;transform-origin:50% 100%;animation:tt 1.5s ease-in-out infinite}
+@keyframes tt{0%,60%,100%{transform:rotate(0)}75%{transform:rotate(6deg)}}
+.pup{animation:fol 1.5s ease-in-out infinite}@keyframes fol{0%,100%{transform:translateX(-6px)}50%{transform:translateX(7px)}}
+.pop{animation:up 4s cubic-bezier(.3,1.5,.5,1) infinite}
+@keyframes up{0%,12%{transform:translateY(170px)}28%,80%{transform:translateY(0)}92%,100%{transform:translateY(170px)}}
+.sign{transform-box:fill-box;transform-origin:50% 100%;animation:sg .8s ease-in-out infinite alternate}
+@keyframes sg{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}
+.hr{font-size:26px;animation:fl2 4s ease-in infinite;opacity:0}
+@keyframes fl2{0%{transform:translateY(40px) scale(.5);opacity:0}20%{opacity:1}100%{transform:translateY(-120px) scale(1.2);opacity:0}}
+</style>
+<g clip-path="url(#r2)">
+<rect width="1000" height="400" fill="url(#bg2)"/><rect width="1000" height="400" fill="url(#st)"/>
+<text x="500" y="48" text-anchor="middle" class="ttl">🐾 Nini &amp; Huihui · Chief Quality Officers</text>
+<text x="500" y="74" text-anchor="middle" class="ttl2">Every board gets a paw-sonal inspection</text>
+
+<g transform="translate(330 0)">
+ <ellipse cx="0" cy="250" rx="70" ry="58" fill="#8e98ab"/>
+ <g class="swipe"><path d="M45 220 C80 225 95 250 100 275" stroke="#8e98ab" stroke-width="26" stroke-linecap="round" fill="none"/>
+  <ellipse cx="100" cy="280" rx="17" ry="13" fill="#8e98ab"/><circle cx="93" cy="284" r="3.5" fill="#f2a9b6"/><circle cx="101" cy="287" r="3.5" fill="#f2a9b6"/><circle cx="109" cy="284" r="3.5" fill="#f2a9b6"/></g>
+ <g transform="translate(0 15)"><g class="tilt">
+  <path d="M-58 120 L-50 78 L-22 104Z" fill="#8e98ab"/><path d="M58 120 L50 78 L22 104Z" fill="#8e98ab"/>
+  <path d="M-50 112 L-47 90 L-32 104Z" fill="#f2a9b6"/><path d="M50 112 L47 90 L32 104Z" fill="#f2a9b6"/>
+  <ellipse cx="0" cy="150" rx="72" ry="58" fill="#8e98ab"/>
+  <ellipse cx="-24" cy="170" rx="22" ry="16" fill="#a9b2c2"/><ellipse cx="24" cy="170" rx="22" ry="16" fill="#a9b2c2"/>
+  <g class="eyes">
+   <circle cx="-27" cy="142" r="16" fill="#f0a33a"/><circle cx="27" cy="142" r="16" fill="#f0a33a"/>
+   <g class="pup"><ellipse cx="-27" cy="143" rx="7" ry="12" fill="#1b1b1b"/><ellipse cx="27" cy="143" rx="7" ry="12" fill="#1b1b1b"/>
+   <circle cx="-23" cy="136" r="4" fill="#fff"/><circle cx="31" cy="136" r="4" fill="#fff"/></g>
+  </g>
+  <path d="M-7 162 L7 162 L0 170Z" fill="#e0889a"/>
+  <path d="M0 170 Q-6 178 -13 174 M0 170 Q6 178 13 174" stroke="#4a5060" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <g stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity=".85"><path d="M-40 166 L-84 158 M-40 172 L-86 174 M40 166 L84 158 M40 172 L86 174"/></g>
+  <ellipse cx="-50" cy="168" rx="10" ry="6" fill="#ff9fb4" opacity=".7"/><ellipse cx="50" cy="168" rx="10" ry="6" fill="#ff9fb4" opacity=".7"/></g></g>
+</g>
+<rect x="40" y="302" width="640" height="16" rx="8" fill="#374151"/>
+<g class="mv" style="animation-delay:-0s"><g transform="translate(0 0)">
+ <rect x="-34" y="-26" width="68" height="40" rx="5" fill="#1f9d55" stroke="#14532d" stroke-width="2"/>
+ <rect x="-12" y="-16" width="24" height="18" rx="2" fill="#1b1b1b"/>
+ <circle cx="-25" cy="-17" r="3" fill="#ffd93d"/><circle cx="25" cy="-17" r="3" fill="#ffd93d"/><circle cx="-25" cy="7" r="3" fill="#ffd93d"/><circle cx="25" cy="7" r="3" fill="#ffd93d"/>
+ <circle class="led" cx="22" cy="-5" r="3.5" fill="#ff4f9a"/>
+ <path d="M-30 -2 H-14 M14 -8 H30" stroke="#86efac" stroke-width="1.5"/></g></g><g class="mv" style="animation-delay:-2s"><g transform="translate(0 0)">
+ <rect x="-34" y="-26" width="68" height="40" rx="5" fill="#1f9d55" stroke="#14532d" stroke-width="2"/>
+ <rect x="-12" y="-16" width="24" height="18" rx="2" fill="#1b1b1b"/>
+ <circle cx="-25" cy="-17" r="3" fill="#ffd93d"/><circle cx="25" cy="-17" r="3" fill="#ffd93d"/><circle cx="-25" cy="7" r="3" fill="#ffd93d"/><circle cx="25" cy="7" r="3" fill="#ffd93d"/>
+ <circle class="led" cx="22" cy="-5" r="3.5" fill="#ff4f9a"/>
+ <path d="M-30 -2 H-14 M14 -8 H30" stroke="#86efac" stroke-width="1.5"/></g></g><g class="mv" style="animation-delay:-4s"><g transform="translate(0 0)">
+ <rect x="-34" y="-26" width="68" height="40" rx="5" fill="#1f9d55" stroke="#14532d" stroke-width="2"/>
+ <rect x="-12" y="-16" width="24" height="18" rx="2" fill="#1b1b1b"/>
+ <circle cx="-25" cy="-17" r="3" fill="#ffd93d"/><circle cx="25" cy="-17" r="3" fill="#ffd93d"/><circle cx="-25" cy="7" r="3" fill="#ffd93d"/><circle cx="25" cy="7" r="3" fill="#ffd93d"/>
+ <circle class="led" cx="22" cy="-5" r="3.5" fill="#ff4f9a"/>
+ <path d="M-30 -2 H-14 M14 -8 H30" stroke="#86efac" stroke-width="1.5"/></g></g>
+<g transform="translate(70 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g><g transform="translate(122 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g><g transform="translate(174 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g><g transform="translate(226 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g><g transform="translate(278 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g><g transform="translate(330 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g><g transform="translate(382 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g><g transform="translate(434 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g><g transform="translate(486 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g><g transform="translate(538 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g><g transform="translate(590 318)"><g class="roll"><circle r="13" fill="#4b5563" stroke="#1f2937" stroke-width="2"/><path d="M-11 0 H11 M0 -11 V11" stroke="#9ca3af" stroke-width="3"/></g></g>
+
+<g transform="translate(830 0)">
+ <g class="pop"><g transform="translate(0 40)">
+  <path d="M-58 120 L-50 78 L-22 104Z" fill="#8e98ab"/><path d="M58 120 L50 78 L22 104Z" fill="#8e98ab"/>
+  <path d="M-50 112 L-47 90 L-32 104Z" fill="#f2a9b6"/><path d="M50 112 L47 90 L32 104Z" fill="#f2a9b6"/>
+  <ellipse cx="0" cy="150" rx="72" ry="58" fill="#8e98ab"/>
+  <ellipse cx="-24" cy="170" rx="22" ry="16" fill="#a9b2c2"/><ellipse cx="24" cy="170" rx="22" ry="16" fill="#a9b2c2"/>
+  <g class="eyes">
+   <circle cx="-27" cy="142" r="16" fill="#f0a33a"/><circle cx="27" cy="142" r="16" fill="#f0a33a"/>
+   <g class="pup"><ellipse cx="-27" cy="143" rx="7" ry="12" fill="#1b1b1b"/><ellipse cx="27" cy="143" rx="7" ry="12" fill="#1b1b1b"/>
+   <circle cx="-23" cy="136" r="4" fill="#fff"/><circle cx="31" cy="136" r="4" fill="#fff"/></g>
+  </g>
+  <path d="M-7 162 L7 162 L0 170Z" fill="#e0889a"/><path d="M-5 172 Q0 186 5 172Z" fill="#ff7b9c"/>
+  <path d="M0 170 Q-6 178 -13 174 M0 170 Q6 178 13 174" stroke="#4a5060" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  <g stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity=".85"><path d="M-40 166 L-84 158 M-40 172 L-86 174 M40 166 L84 158 M40 172 L86 174"/></g>
+  <ellipse cx="-50" cy="168" rx="10" ry="6" fill="#ff9fb4" opacity=".7"/><ellipse cx="50" cy="168" rx="10" ry="6" fill="#ff9fb4" opacity=".7"/></g>
+  <g class="sign"><rect x="-180" y="120" width="120" height="58" rx="10" fill="#fff" stroke="#2b1d4a" stroke-width="3"/>
+   <text x="-120" y="146" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-weight:900;font-size:15px;fill:#2b1d4a">QC CHECK</text>
+   <text x="-120" y="168" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-weight:900;font-size:15px;fill:#16a34a">PURR-FECT ✓</text>
+   <rect x="-124" y="178" width="8" height="40" fill="#b45309"/></g>
+ </g>
+ <path d="M-110 250 L-90 220 H90 L110 250Z" fill="#e3b778" stroke="#7c5427" stroke-width="3"/>
+ <rect x="-110" y="250" width="220" height="110" fill="#d9a35f" stroke="#7c5427" stroke-width="3"/>
+ <rect x="-80" y="282" width="160" height="40" rx="8" fill="#fff"/>
+ <g class="" transform="translate(-72 289) scale(0.7310)"><g transform="translate(-1.56 -17.48)"><path fill="#c00" fill-rule="evenodd" d="M34.21,46.09a4,4,0,1,0,4,4A4,4,0,0,0,34.21,46.09ZM29.62,17.48H10.24a8.7,8.7,0,0,0-8.68,8.68V45.55a8.7,8.7,0,0,0,8.68,8.68H30a5.89,5.89,0,0,1-1.510-5.42H10.24A3.26,3.26,0,0,1,7,45.55V26.16a3.27,3.27,0,0,1,3.26-3.26H29.62a3.27,3.27,0,0,1,3.26,3.26V44.41a5.890,5.890,0,0,1,5.42,1.51V26.16A8.7,8.7,0,0,0,29.62,17.48ZM29.3,45.23V26.48H23.88v6.66H16V26.48H10.56V45.23H16V38.56h7.9v6.67Z"/></g>
+<polygon class="lk" points="61.8 5.12 61.8 22.57 61.68 22.57 49.73 5.16 49.7 5.12 44.43 5.12 44.43 33.03 50.46 33.03 50.46 15.57 50.54 15.57 62.61 33.03 67.81 33.03 67.81 5.12 61.8 5.12"/>
+<polygon class="lk" points="102.58 22.54 108.65 12.05 102.54 12.05 98.67 19.24 94.9 12.05 88.75 12.05 94.75 22.54 88.53 33.03 94.68 33.03 98.67 25.93 102.7 32.99 102.73 33.03 108.82 33.03 102.58 22.54"/>
+<g transform="translate(-1.56 -17.48)">
+<path fill="#c00" d="M174.38,32.39h-5.93a5.82,5.82,0,0,0-.67-2.05,5.29,5.29,0,0,0-1.28-1.54,5.94,5.94,0,0,0-1.81-1,6.89,6.89,0,0,0-2.22-.34,6.7,6.7,0,0,0-3.75,1.06,6.89,6.89,0,0,0-2.48,3.09,12.25,12.25,0,0,0-.88,4.91,12.44,12.44,0,0,0,.89,5,6.4,6.4,0,0,0,6.18,4.08,7.62,7.62,0,0,0,2.19-.31,5.89,5.89,0,0,0,1.8-.92,5.1,5.1,0,0,0,1.3-1.47,5.84,5.84,0,0,0,.73-2l5.93,0a10.7,10.7,0,0,1-1.14,3.68,11.26,11.26,0,0,1-2.45,3.16A11.730,11.730,0,0,1,167.13,50a13.37,13.37,0,0,1-4.79.81,13,13,0,0,1-6.63-1.68,11.8,11.8,0,0,1-4.61-4.87,16.2,16.2,0,0,1-1.69-7.71,16.13,16.13,0,0,1,1.71-7.72A12,12,0,0,1,155.75,24a13.1,13.1,0,0,1,6.59-1.67,14.36,14.36,0,0,1,4.48.68,11.54,11.54,0,0,1,3.66,2,10.28,10.28,0,0,1,2.61,3.16A12,12,0,0,1,174.38,32.39Z"/>
+<path class="lk" d="M123.29,45.86l0-.08h-.08l-.62.12a4.25,4.25,0,0,1-.8.07,2.7,2.7,0,0,1-1-.17,1.21,1.21,0,0,1-.64-.58,2.45,2.45,0,0,1-.24-1.2V34h3.92V29.53H119.9V22.47L114,25.88l-.05,0v3.63h-2.84V34H114V44.79a6.15,6.15,0,0,0,.87,3.43,5.17,5.17,0,0,0,2.47,2,8.54,8.54,0,0,0,3.23.58H121a10.63,10.63,0,0,0,1.920-.23c.54-.12.94-.23,1.23-.32l.07,0Z"/>
+<path class="lk" d="M77.32,41.59H90.69V39.91a13.3,13.3,0,0,0-.75-4.67,9.33,9.33,0,0,0-2.1-3.33,8.79,8.79,0,0,0-3.15-2,11.35,11.35,0,0,0-3.87-.66,10.31,10.31,0,0,0-5.37,1.37,9.39,9.39,0,0,0-3.55,3.81,12.35,12.35,0,0,0-1.26,5.68,12.36,12.36,0,0,0,1.26,5.73,9,9,0,0,0,3.59,3.75,11.23,11.23,0,0,0,5.56,1.32,12.28,12.28,0,0,0,4.58-.8,8.55,8.55,0,0,0,3.26-2.24,7.52,7.52,0,0,0,1.68-3.4l0-.09L85.15,44h-.06l0,0a3.54,3.54,0,0,1-.85,1.3,3.68,3.68,0,0,1-1.34.8,5.56,5.56,0,0,1-1.73.26,4.86,4.86,0,0,1-2.47-.6,4,4,0,0,1-1.6-1.7,5.78,5.78,0,0,1-.56-2.64V37.92a4.5,4.5,0,0,1,.56-2,4.2,4.2,0,0,1,1.55-1.58,4.37,4.37,0,0,1,2.28-.59,4.26,4.26,0,0,1,2.17.54,3.87,3.87,0,0,1,1.47,1.48,4.39,4.39,0,0,1,.53,2.08H77.32Z"/>
+<path fill="#c00" d="M146.94,27.2a8.31,8.31,0,0,0-3.4-3.32,11.17,11.17,0,0,0-5.38-1.2H127.22V50.43h5.86V42.32h0V36.73h0V27.48h4a6.15,6.15,0,0,1,2.82.57,3.86,3.86,0,0,1,1.66,1.61,5.6,5.6,0,0,1,0,4.84,3.9,3.9,0,0,1-1.65,1.64,6,6,0,0,1-2.8.59h-3.18v4.7H138a11.58,11.58,0,0,0,5.45-1.18A8.24,8.24,0,0,0,146.92,37a9.8,9.8,0,0,0,1.19-4.88A9.92,9.92,0,0,0,146.94,27.2Z"/>
+<path fill="#c00" d="M197.11,39.23a6.34,6.34,0,0,0-2.26-2.31,6.22,6.22,0,0,0-3-.89v-.28a7.28,7.28,0,0,0,2.58-1.1,5.61,5.61,0,0,0,1.78-2,6.06,6.06,0,0,0,.65-2.86,6.65,6.65,0,0,0-1-3.69,6.77,6.77,0,0,0-3.08-2.51,12.48,12.48,0,0,0-5.1-.91H176.57V50.43h11.85a12.33,12.33,0,0,0,5.24-1,7.4,7.4,0,0,0,3.22-2.730A7.23,7.23,0,0,0,198,42.76,7,7,0,0,0,197.11,39.23Zm-6.32,5.46a5.51,5.51,0,0,1-3.57.94h-4.79V38.26h0v-4h0V27.42h4.46a4.46,4.46,0,0,1,3,.92A3.08,3.08,0,0,1,191,30.77a3.16,3.16,0,0,1-.55,1.88,3.59,3.59,0,0,1-1.49,1.22,5.22,5.22,0,0,1-2.150.42h-3.54v4h4.11a5.52,5.52,0,0,1,2.43.5,3.82,3.82,0,0,1,1.58,1.38,3.76,3.76,0,0,1,.56,2A3.12,3.12,0,0,1,190.79,44.69Z"/>
+</g>
+</g>
+ <text x="0" y="345" text-anchor="middle" style="font-family:'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif;font-weight:800;font-size:13px;fill:#7c5427">FRAGILE · CONTAINS CAT</text>
+</g>
+<text x="330" y="378" text-anchor="middle" class="nm">Nini</text>
+<text x="830" y="210" text-anchor="middle" class="nm" style="opacity:0">.</text>
+<text x="830" y="388" text-anchor="middle" class="nm">Huihui</text>
+<text x="240" y="200" class="hr" style="animation-delay:-0s">💖</text><text x="430" y="200" class="hr" style="animation-delay:-1.2s">✨</text><text x="720" y="200" class="hr" style="animation-delay:-2.1s">💜</text><text x="930" y="200" class="hr" style="animation-delay:-3s">⭐</text>
+</g></svg>
